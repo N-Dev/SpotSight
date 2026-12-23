@@ -131,6 +131,7 @@ class FocusInfo(
  * A screen shows the picture by attaching its PreviewView ([attach] and [detach]); frames go to one
  * [CameraUse] at a time. Runs on the main thread.
  */
+@androidx.annotation.OptIn(androidx.camera.camera2.interop.ExperimentalCamera2Interop::class)
 class CameraHost(private val context: Context) : LifecycleOwner {
     companion object {
         /** Plenty for finding things: the finder looks at 416 pixels. */

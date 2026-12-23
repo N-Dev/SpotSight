@@ -161,10 +161,13 @@ class Classifier(private val cfg: ClassifierConfig, val labels: Labels) {
             return doubleArrayOf((cx - sw / 2).coerceIn(0.0, fw - sw), (cy - sh / 2).coerceIn(0.0, fh - sh), sw, sh)
         }
 
-        /** The square in the middle of the picture that Aim looks at. */
+        /**
+         * The square that Aim looks at: in the middle, or a bit above it in a tall picture, where the answers
+         * below don't cover it.
+         */
         fun centre(fw: Int, fh: Int, part: Double = AIM): DoubleArray {
             val s = min(fw, fh) * part
-            return doubleArrayOf((fw - s) / 2, (fh - s) / 2, s, s)
+            return doubleArrayOf((fw - s) / 2, (fh - s) * (if (fh > fw) 0.32 else 0.5), s, s)
         }
 
         /** How much of the picture's shorter side Aim's square takes. */

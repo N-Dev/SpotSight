@@ -406,8 +406,8 @@ class Spotter(private val app: App) : FrameSink {
         fun DoubleArray.fractions(w: Int, h: Int) = doubleArrayOf(this[0] / w, this[1] / h, (this[0] + this[2]) / w, (this[1] + this[3]) / h)
 
         /** A square round a spot that was tapped where nothing is boxed. */
-        fun around(x: Double, y: Double, w: Int, h: Int): DoubleArray {
-            val s = minOf(w, h) * 0.42
+        fun around(x: Double, y: Double, w: Int, h: Int, part: Double = 0.42): DoubleArray {
+            val s = minOf(w, h) * part
             val l = (x * w - s / 2).coerceIn(0.0, w - s)
             val t = (y * h - s / 2).coerceIn(0.0, h - s)
             return doubleArrayOf(l, t, s, s).fractions(w, h)

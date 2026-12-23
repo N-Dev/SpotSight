@@ -119,7 +119,7 @@ fun SettingsScreen() {
         Card {
             Text(
                 "Everything is recognised on this phone. The camera picture is looked at and thrown away, and nothing is saved unless you tap Keep. " +
-                    "People are only ever labelled “Person”. The only thing SpotSight asks the internet is whether there’s an update, if you allow it below.",
+                    "People are only ever labelled “Person”. The only thing SpotSight asks the internet is whether there’s an update, once a day. You can turn that off below.",
                 color = C.muted, fontSize = 13.sp, lineHeight = 18.sp,
             )
             OutlinedButton(onClick = { clearing = true }, modifier = Modifier.padding(top = 10.dp), colors = ButtonDefaults.outlinedButtonColors(contentColor = C.red)) { Text("Delete everything kept") }

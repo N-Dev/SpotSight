@@ -88,7 +88,7 @@ fun StillScreen(still: Still, onClose: () -> Unit) {
         things = found
         if (ask == null) {
             val big = found.maxByOrNull { (it.box[2] - it.box[0]) * (it.box[3] - it.box[1]) }
-            ask = if (big != null) Ask(big, null) else Ask(null, doubleArrayOf(0.1, 0.1, 0.9, 0.9))
+            ask = if (big != null) Ask(big, null) else Ask(null, Spotter.around(0.5, 0.5, still.picture.width, still.picture.height, 0.94))
         }
     }
     LaunchedEffect(ask) {
@@ -210,9 +210,9 @@ private fun Answer(e: Exam, still: Still) {
 
 @Composable
 private fun PlateCard(p: PlateResult) {
-    Row(Modifier.padding(top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+    Column(Modifier.padding(top = 12.dp)) {
         PlateGraphic(p.text, Formats.bandFor(p.region), big = true, yellow = p.profile == "UK")
-        Column(Modifier.padding(start = 12.dp)) {
+        Column(Modifier.padding(top = 6.dp)) {
             val where = listOfNotNull(p.info?.county, p.info?.area).firstOrNull() ?: p.region
             where?.let { Text(it, color = C.text, fontSize = 14.sp, fontWeight = FontWeight.SemiBold) }
             if (p.registered.isNotEmpty()) Text(p.registered, color = C.muted, fontSize = 13.sp)

@@ -1,6 +1,7 @@
 package io.github.ndev.spotsight
 
 import android.Manifest
+import android.content.pm.ActivityInfo
 import android.net.Uri
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
@@ -87,10 +88,14 @@ class ScreensTest {
         settle()
         assertFalse(app.prefs.picks.has(2))
         assertTrue(app.prefs.picks.has(16))
+        Shots.take("04-choose-animals")
+        // Breeds are a menu further down, with the pets.
+        compose.onNodeWithTag("open-pets").performScrollTo().performClick()
+        waitForText("LOOK CLOSER")
         compose.onNodeWithTag("pick-breeds").performScrollTo().performClick()
         settle()
         assertEquals(setOf(Specialist.BREEDS), app.prefs.picks.active.toSet())
-        Shots.take("04-choose-animals")
+        Shots.take("04-choose-pets")
     }
 
     @Test
@@ -129,6 +134,37 @@ class ScreensTest {
         waitForTag("answer", 120_000)
         settle()
         Shots.take("08-photo-cow")
+    }
+
+    @Test
+    fun aBirdIsNamedAndAFoxgloveComesWithAWarning() {
+        share("chaffinch.jpg")
+        waitForText("Chaffinch", 120_000)
+        settle()
+        Shots.take("11-photo-chaffinch")
+        share("foxglove.jpg")
+        waitForText("Purple foxglove", 120_000)
+        waitForText("Never eat", substring = true)
+        settle()
+        Shots.take("12-photo-foxglove")
+    }
+
+    @Test
+    fun sideways() {
+        val a = compose.activity
+        a.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
+        try {
+            settle(3000)
+            compose.waitUntil(90_000) { app.spotter.ui.value.ready }
+            settle()
+            Shots.take("13-sideways")
+            share("coffee.jpg")
+            waitForTag("answer", 120_000)
+            settle()
+            Shots.take("14-photo-sideways")
+        } finally {
+            compose.activity.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
+        }
     }
 
     @Test

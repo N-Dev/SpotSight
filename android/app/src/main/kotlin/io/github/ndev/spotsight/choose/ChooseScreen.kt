@@ -127,7 +127,7 @@ private fun summary(p: Picks): String {
 
 private fun counted(n: Node, p: Picks): String {
     val on = n.kinds.count { p.has(it.coco) }
-    return if (on == n.kinds.size) "$on things" else "$on of ${n.kinds.size}"
+    return if (on == n.kinds.size) "$on thing${if (on == 1) "" else "s"}" else "$on of ${n.kinds.size}"
 }
 
 private fun Tick.state() = when (this) {

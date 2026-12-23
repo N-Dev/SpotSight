@@ -1,7 +1,8 @@
 # SpotSight
 
 Point the camera at anything and SpotSight says what it is. An Android app that does all of it on the phone:
-no picture is uploaded, and it works with no signal.
+no picture is uploaded, and it works with no signal. The only thing it asks the internet is whether there's a
+newer version, once a day, which you can turn off.
 
 **Install:** open <https://github.com/N-Dev/SpotSight/releases/latest/download/SpotSight.apk> on the phone,
 allow your browser to install unknown apps when Android asks (once), and tap Install. New versions install
@@ -17,7 +18,7 @@ over the old one. Android 8 or later, 64-bit. It's a big download (about 135 MB)
 
 ### Choosing what to spot
 
-The **Choose** tab has everything in menus: Vehicles, Animals, Home and so on, each opening into what's in
+The **Choose** tab has everything in menus: Vehicles, Animals, Around the house and so on, each opening into what's in
 it. Tick a whole group, or go in and tick single things; "Only these" drops everything else. Everything is
 ticked to begin with.
 

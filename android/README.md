@@ -7,7 +7,9 @@
   finder moves to the light one.
 - The **specialists** run on a thread of their own, on half the cores, one thing at a time: new things first,
   and the biggest of those. Their answers are averaged over several looks, and a thing whose name has settled
-  is only looked at again every few seconds. A specialist that isn't ticked is never loaded.
+  is only looked at again every few seconds. A specialist that isn't ticked never runs on the live picture.
+- Tapping something asks whichever models could help with that one thing, ticked or not. Number plates are the
+  exception: they're never read unless they're ticked.
 - With nothing in view for a few seconds, or when the phone gets hot, it looks less often.
 - The **speed test** (offered at first launch) tries each model on this phone's processors, checks the answers
   are still right, and keeps the fastest.

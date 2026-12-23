@@ -2123,7 +2123,7 @@ Brown Swiss		A	2119
 Charolais		A	2110
 Jersey (dairy cattle)		A	2119
 Devon		A	2103
-Durham		A	2110
+Shorthorn		A	2110
 Galloway		A	2110
 Friesian		A	2119
 Guernsey		A	2119
@@ -3315,7 +3315,7 @@ Car wheel			7227
 Caryatid			3579
 Case			
 Case (container)			
-Case knife (knife)			4915
+Case knife			4915
 Case knife			6750
 Casement			6135
 Casement window			7261
@@ -3589,8 +3589,8 @@ Common room			5042
 Communications satellite			6140
 Communication system			
 Commuter			5556
-Compact			
-Compact (car)		V	3265
+Powder compact			
+Small car		V	3265
 Compact disk			5437
 Compact-disk burner			5942
 Compass			
@@ -4409,7 +4409,7 @@ Gasmask			5157
 Gas meter			5215
 Gasoline engine			4643
 Gasoline gauge			4425
-Gas oven (oven)			5468
+Gas oven			5468
 Gas oven			4352
 Petrol pump			5841
 Gas range			6634
@@ -4610,7 +4610,7 @@ Combine harvester			4158
 Hasp			3346
 Hat			
 Hatbox			2731
-Hatchback (car door)			3282
+Hatchback			3282
 Hatchback		V	3265
 Hatchet			2696
 Hatpin			5658
@@ -6296,7 +6296,7 @@ Shoe shop			6299
 Shoetree			
 Shofar			4708
 Shoji			
-Shooting brake		V	2857
+Estate car		V	2857
 Shop			
 Shopping bag			2728
 Shopping basket			2810
@@ -6405,7 +6405,7 @@ Slit lamp			4048
 Sloop		V	6112
 Slop basin			3040
 Slot machine			6407
-Slot machine (machine)			
+Slot machine			
 Sluice			
 Small boat		V	2970
 Small stores			6299
@@ -6668,7 +6668,7 @@ Stump			5776
 Stun gun			
 Stupa			6325
 Sty			
-Subcompact		V	3265
+Small car		V	3265
 Submachine gun			5099
 Submarine		V	7170
 Submersible			
@@ -6799,7 +6799,7 @@ Tarpaulin
 Tartan			
 Tattoo			
 Taximeter			5215
-Tea bag (bag)			2728
+Tea bag			2728
 Tea ball			
 Tea cart		V	6229
 Teacup			3762
@@ -7156,7 +7156,7 @@ Waist pack			5788
 Walker (framework)			
 Walker			6290
 Walkie-talkie			3589
-Walking stick (stick)			6607
+Walking stick			6607
 Walkman			6602
 Wall			4171
 Wall clock			3508
@@ -7184,7 +7184,7 @@ Watch cap			3253
 Watch case			
 Watchtower			6957
 Water bottle			3026
-Water butt (butt)			2790
+Water butt			2790
 Water closet			6918
 Water cooler			
 Water faucet			4162
@@ -7261,7 +7261,7 @@ Windmill (generator)			4436
 Windmill			5233
 Window			
 Window (display)			3888
-Window blind (blind)			2953
+Window blind			2953
 Window box			3050
 Window frame			
 Window screen			
@@ -7281,7 +7281,7 @@ Wineglass			4452
 Winery			3891
 Wing			2545
 Wing chair			4026
-Wing nut (nut)			
+Wing nut			
 Wing tip (toecap)			
 Wing tip			6290
 Wiper			4867
@@ -7320,7 +7320,7 @@ Wrench
 Wrestling mat			5166
 Wringer			3521
 Wristwatch			7181
-Writing desk (desk)			3819
+Writing desk			3819
 Writing desk			
 Writing implement			
 Xerox			
@@ -8569,7 +8569,7 @@ Eggnog			8561
 Tea			
 Tea bag			8568
 Tea			8344
-Cuppa			8570
+Cup of tea			8570
 Ice tea			8570
 Souchong			8568
 Oolong			8568

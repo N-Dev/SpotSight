@@ -128,13 +128,13 @@ fun AimSquare(frameW: Int, frameH: Int, color: Color, modifier: Modifier) {
     Canvas(modifier) {
         if (frameW == 0) return@Canvas
         val fit = Fit(size.width, size.height, frameW, frameH)
-        val s = minOf(fit.width, fit.height) * io.github.ndev.spotsight.core.things.Classifier.AIM.toFloat()
-        val r = Rect(Offset(fit.left + (fit.width - s) / 2, fit.top + (fit.height - s) / 2), Size(s, s))
+        val sq = io.github.ndev.spotsight.core.things.Classifier.centre(frameW, frameH)
+        val r = fit.rect(doubleArrayOf(sq[0] / frameW, sq[1] / frameH, (sq[0] + sq[2]) / frameW, (sq[1] + sq[3]) / frameH))
         val dim = Color.Black.copy(alpha = 0.38f)
         drawRect(dim, Offset(fit.left, fit.top), Size(fit.width, r.top - fit.top))
         drawRect(dim, Offset(fit.left, r.bottom), Size(fit.width, fit.top + fit.height - r.bottom))
-        drawRect(dim, Offset(fit.left, r.top), Size(r.left - fit.left, s))
-        drawRect(dim, Offset(r.right, r.top), Size(fit.left + fit.width - r.right, s))
+        drawRect(dim, Offset(fit.left, r.top), Size(r.left - fit.left, r.height))
+        drawRect(dim, Offset(r.right, r.top), Size(fit.left + fit.width - r.right, r.height))
         frame(r, color, strong = true)
     }
 }

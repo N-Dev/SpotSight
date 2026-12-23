@@ -39,14 +39,14 @@ fun percent(p: Double): String = if (p < 0.01) "<1%" else "${Math.round(p * 100)
 
 /** Answers with how likely each is, as a bar behind the name: the first stands out. */
 @Composable
-fun GuessList(guesses: List<Guess>, color: Color, modifier: Modifier = Modifier) {
+fun GuessList(guesses: List<Guess>, color: Color, modifier: Modifier = Modifier, tight: Boolean = false) {
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         guesses.forEachIndexed { i, g ->
             Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(C.surface2)) {
                 Box(Modifier.matchParentSize()) {
                     Box(Modifier.fillMaxWidth(g.p.toFloat().coerceIn(0.01f, 1f)).fillMaxHeight().background(color.copy(alpha = if (i == 0) 0.34f else 0.16f)))
                 }
-                Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = if (tight) 4.dp else 8.dp), verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
                         Text(g.name, color = C.text, fontSize = 15.sp, fontWeight = if (i == 0) FontWeight.Bold else FontWeight.Normal, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         g.detail?.let { Text(it, color = C.muted, fontSize = 12.sp, fontStyle = FontStyle.Italic, maxLines = 1, overflow = TextOverflow.Ellipsis) }

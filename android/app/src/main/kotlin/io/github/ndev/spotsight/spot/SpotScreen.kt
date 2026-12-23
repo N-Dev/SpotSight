@@ -50,6 +50,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.LifecycleStartEffect
@@ -239,15 +240,15 @@ private fun Live(app: App, message: String?, onPhoto: () -> Unit, onChoose: () -
             ) {
                 // What's being spotted: opens the menus.
                 Row(
-                    Modifier.weight(1f, fill = false).testTag("choose-button").clip(RoundedCornerShape(50)).background(C.surface2).clickable(onClick = onChoose).padding(horizontal = 14.dp, vertical = 11.dp),
+                    Modifier.weight(1f, fill = false).testTag("choose-button").clip(RoundedCornerShape(50)).background(C.surface2).clickable(onClick = onChoose).padding(horizontal = 12.dp, vertical = 11.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Icon(Ic.choose, contentDescription = null, tint = C.accent, modifier = Modifier.size(18.dp))
                     Spacer(Modifier.width(8.dp))
                     Column {
-                        Text(if (aim) "Anything" else picks.summary(), color = C.text, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                        Text(if (aim) "Anything" else picks.summary(), color = C.text, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         val closer = if (aim) picks.active.filter { it == Specialist.NATURE } else picks.active.filter { it != Specialist.NATURE }
-                        if (closer.isNotEmpty()) Text("+ " + closer.joinToString { it.label.lowercase() }, color = C.accent, fontSize = 11.5.sp, maxLines = 1)
+                        if (closer.isNotEmpty()) Text("+ " + closer.joinToString { it.label.lowercase() }, color = C.accent, fontSize = 11.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
                 Spacer(Modifier.width(10.dp))
@@ -264,7 +265,7 @@ private fun ModeSwitch(aim: Boolean, onChange: (Boolean) -> Unit) {
         for ((on, icon, label) in listOf(Triple(!aim, Ic.spot, "All"), Triple(aim, Ic.aim, "Aim"))) {
             Row(
                 Modifier.testTag("mode-${label.lowercase()}").clip(RoundedCornerShape(50)).background(if (on) C.accent else Color.Transparent)
-                    .clickable { if (!on) onChange(label == "Aim") }.padding(horizontal = 14.dp, vertical = 9.dp),
+                    .clickable { if (!on) onChange(label == "Aim") }.padding(horizontal = 10.dp, vertical = 9.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Icon(icon, contentDescription = null, tint = if (on) C.onAccent else C.muted, modifier = Modifier.size(18.dp))
@@ -279,12 +280,12 @@ private fun ModeSwitch(aim: Boolean, onChange: (Boolean) -> Unit) {
 private fun AimCard(a: Aimed?, nature: Boolean) {
     Column(
         Modifier.padding(horizontal = 14.dp).widthIn(max = 460.dp).fillMaxWidth().testTag("aim-card").clip(RoundedCornerShape(18.dp)).background(Color(0xE6131719))
-            .border(1.dp, C.line, RoundedCornerShape(18.dp)).padding(12.dp),
+            .border(1.dp, C.line, RoundedCornerShape(18.dp)).padding(9.dp),
     ) {
         if (a == null || a.guesses.isEmpty()) {
             Text("Fill the square with one thing", color = C.muted, fontSize = 14.sp)
         } else {
-            GuessList(a.guesses, C.of(a.group))
+            GuessList(a.guesses, C.of(a.group), tight = true)
             val hint = when {
                 a.group == "nature" -> "A suggestion, not an identification. Never eat something because of it."
                 a.living && !nature -> "Tick Plants and wildlife in Choose for the species."

@@ -39,6 +39,8 @@ NAMES = {
     "n02123597": "Siamese cat", "n02124075": "Egyptian cat", "n02110185": "Siberian husky", "n03379051": "Football helmet",
     "n04026417": "Purse", "n02769748": "Backpack", "n04204347": "Shopping trolley",
     "n03891332": "Parking meter", "n04009552": "Projector", "n03271574": "Electric fan", "n04517823": "Vacuum cleaner",
+    "n03079136": "Small car", "n04347119": "Small car", "n03498662": "Hatchback", "n03498781": "Hatchback", "n02407071": "Shorthorn",
+    "n04201733": "Estate car", "n07933799": "Cup of tea", "n03078995": "Powder compact",
     "n01514668": "Cockerel", "n01792158": "Cockerel", "n02389346": "Donkey", "n02389559": "Donkey",
     "n03131574": "Cot", "n03133878": "Slow cooker", "n04335435": "Tram", "n03967562": "Plough", "n04252225": "Snow plough",
     "n07716358": "Courgette", "n03877472": "Pyjamas", "n03594734": "Jeans", "n02786058": "Plaster", "n02807133": "Swimming cap",
@@ -203,7 +205,7 @@ def general(args):
             # Two everyday names for one thing (two sorts of "sunglasses") are better counted together.
             # A banana is a banana, whether it's the fruit or the plant.
             natural = bool(ancestors(r[0]) & NATURAL) and bool(ancestors(same[0][0]) & NATURAL)
-            if kind and not natural and not (r[0] in NAMES and same[0][0] in NAMES):
+            if kind and kind.lower() not in name.split() and not natural and not (r[0] in NAMES and same[0][0] in NAMES):
                 r[1] = f"{r[1]} ({kind})"
     return rows
 
