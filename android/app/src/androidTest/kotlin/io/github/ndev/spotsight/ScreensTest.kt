@@ -157,6 +157,9 @@ class ScreensTest {
             settle(3000)
             compose.waitUntil(90_000) { app.spotter.ui.value.ready }
             settle()
+            val u = app.spotter.ui.value
+            Shots.log("sideways: frame ${u.frameW}x${u.frameH}, screen turned ${a.display?.rotation}")
+            assertTrue("the picture is wide when the phone is: ${u.frameW}x${u.frameH}", u.frameW > u.frameH)
             Shots.take("13-sideways")
             share("coffee.jpg")
             waitForTag("answer", 120_000)

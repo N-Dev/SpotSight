@@ -87,7 +87,8 @@ fun StillScreen(still: Still, onClose: () -> Unit) {
         val found = r.getOrDefault(emptyList())
         things = found
         if (ask == null) {
-            val big = found.maxByOrNull { (it.box[2] - it.box[0]) * (it.box[3] - it.box[1]) }
+            // The biggest thing, but what's on a table (or a bed, or a sofa) rather than the table.
+            val big = found.maxByOrNull { (it.box[2] - it.box[0]) * (it.box[3] - it.box[1]) * if (it.kind in UNDER) 0.2 else 1.0 }
             ask = if (big != null) Ask(big, null) else Ask(null, Spotter.around(0.5, 0.5, still.picture.width, still.picture.height, 0.94))
         }
     }
@@ -160,6 +161,9 @@ fun StillScreen(still: Still, onClose: () -> Unit) {
 }
 
 private const val SPOT = -1
+
+/** Sofas, beds and tables. */
+private val UNDER = setOf(57, 59, 60)
 
 @Composable
 private fun Answer(e: Exam, still: Still) {

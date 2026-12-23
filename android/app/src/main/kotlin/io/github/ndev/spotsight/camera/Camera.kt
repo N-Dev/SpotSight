@@ -38,6 +38,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.viewinterop.AndroidView
@@ -234,6 +235,7 @@ class CameraHost(private val context: Context) : LifecycleOwner {
     }
 
     fun setRotation(r: Int) {
+        if (r != rotation) DebugLog.add("camera", "The screen turned: ${r * 90}°")
         rotation = r
         analysis?.targetRotation = r
         preview?.targetRotation = r
@@ -494,6 +496,10 @@ fun CameraPreview(modifier: Modifier, use: CameraUse, zoom: Float) {
         dm?.registerDisplayListener(listener, Handler(Looper.getMainLooper()))
         onDispose { dm?.unregisterDisplayListener(listener) }
     }
+
+    // The screen's own size changes with it too, which is another chance to notice.
+    val turned = LocalConfiguration.current.orientation
+    LaunchedEffect(turned) { host.setRotation(rotation()) }
 
     LaunchedEffect(zoom) { host.setZoom(zoom) }
 
