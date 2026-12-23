@@ -52,6 +52,7 @@ import io.github.ndev.spotsight.App
 import io.github.ndev.spotsight.debug.DebugLog
 import kotlinx.coroutines.flow.MutableStateFlow
 import java.util.concurrent.Executors
+import kotlin.math.abs
 
 /** Receives camera frames on a background thread: the frame (upright) and when it was captured (ms). */
 interface FrameSink {
@@ -382,11 +383,18 @@ class CameraHost(private val context: Context) : LifecycleOwner {
         }, ContextCompat.getMainExecutor(context))
     }
 
-    private fun bind(p: ProcessCameraProvider, use: CameraUse) {
+    /** The size of the picture on the screen and of the frames the AI sees, as the camera gives them. */
+    @Volatile
+    var sizes: Pair<Size, Size>? = null
+        private set
+
+    private fun ratio(s: Size) = maxOf(s.width, s.height).toDouble() / minOf(s.width, s.height)
+
+    private fun bind(p: ProcessCameraProvider, use: CameraUse, shape: Int = AspectRatio.RATIO_16_9) {
         p.unbindAll()
         camera.value = null
         surfaceView = null
-        val aspect = AspectRatioStrategy(AspectRatio.RATIO_16_9, AspectRatioStrategy.FALLBACK_RULE_AUTO)
+        val aspect = AspectRatioStrategy(shape, AspectRatioStrategy.FALLBACK_RULE_AUTO)
         val pvb = Preview.Builder()
             .setResolutionSelector(ResolutionSelector.Builder().setAspectRatioStrategy(aspect).build())
             .setTargetRotation(rotation)
@@ -409,11 +417,20 @@ class CameraHost(private val context: Context) : LifecycleOwner {
         analysis = an
         try {
             val cam = p.bindToLifecycle(this, CameraSelector.DEFAULT_BACK_CAMERA, pv, an)
+            val onScreen = pv.resolutionInfo?.resolution
+            val seen = an.resolutionInfo?.resolution
+            sizes = if (onScreen != null && seen != null) onScreen to seen else null
+            // Boxes only land on things if both are the same shape. A camera without a wide picture for
+            // the screen gets 4:3 for both, which they all have.
+            if (onScreen != null && seen != null && abs(ratio(onScreen) - ratio(seen)) > 0.05 && shape == AspectRatio.RATIO_16_9) {
+                DebugLog.add("camera", "The picture is $onScreen but frames are $seen: using 4:3 for both")
+                return bind(p, use, AspectRatio.RATIO_4_3)
+            }
             bound = use
             camera.value = cam
             cam.cameraInfo.zoomState.removeObservers(this)
             cam.cameraInfo.zoomState.observe(this) { zs -> zoom.value = ZoomInfo(zs.zoomRatio, zs.minZoomRatio, zs.maxZoomRatio) }
-            DebugLog.add("camera", "Camera set up for ${use.name}, asking for ${use.resolution}")
+            DebugLog.add("camera", "Camera set up for ${use.name}: $onScreen on the screen, frames $seen (asked for ${use.resolution})")
             readLens(cam)
             held = false
             applyFocus()

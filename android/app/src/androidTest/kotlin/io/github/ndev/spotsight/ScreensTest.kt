@@ -68,6 +68,9 @@ class ScreensTest {
         // The emulator's camera is a test pattern, so this only shows that frames are looked at.
         compose.waitUntil(90_000) { app.spotter.ui.value.frames > 3 }
         settle()
+        val (screen, seen) = app.camera.sizes!!
+        Shots.log("camera: $screen on the screen, frames $seen")
+        assertEquals("boxes land on things: the picture and the frames are one shape", screen.width.toDouble() / screen.height, seen.width.toDouble() / seen.height, 0.05)
         Shots.take("01-spot")
         compose.onNodeWithTag("mode-aim").performClick()
         compose.waitUntil(90_000) { app.spotter.ui.value.aimed != null }
