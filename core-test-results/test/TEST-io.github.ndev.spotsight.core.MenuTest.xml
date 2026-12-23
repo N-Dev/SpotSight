@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.ndev.spotsight.core.MenuTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-23T15:56:59Z" hostname="runnervmee2he" time="0.104">
+  <properties/>
+  <testcase name="aGroupTicksItsThingsAndNeverPlates" classname="io.github.ndev.spotsight.core.MenuTest" time="0.064"/>
+  <testcase name="everythingTheFinderKnowsIsInTheMenuOnce" classname="io.github.ndev.spotsight.core.MenuTest" time="0.006"/>
+  <testcase name="aSpecialistIsTickedByItselfAndGoesWithItsGroup" classname="io.github.ndev.spotsight.core.MenuTest" time="0.006"/>
+  <testcase name="savedAndReadBack" classname="io.github.ndev.spotsight.core.MenuTest" time="0.024"/>
+  <testcase name="firstLaunchTicksThingsButNoSpecialists" classname="io.github.ndev.spotsight.core.MenuTest" time="0.0"/>
+  <testcase name="aGroupOfSpecialistsOnlyGoesByThem" classname="io.github.ndev.spotsight.core.MenuTest" time="0.001"/>
+  <testcase name="onlyThisGroup" classname="io.github.ndev.spotsight.core.MenuTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

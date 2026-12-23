@@ -1,0 +1,79 @@
+12-23 16:00:08.249 D/AndroidRuntime( 3351): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-23 16:00:08.253 I/AndroidRuntime( 3351): Using default boot image
+12-23 16:00:08.253 I/AndroidRuntime( 3351): Leaving lock profiling enabled
+12-23 16:00:08.607 D/AndroidRuntime( 3351): Calling main entry com.android.commands.am.Am
+12-23 16:00:12.543 I/SpotSight( 3449): [update] Up to date (no releases)
+12-23 16:00:13.041 I/SpotSight( 3449): [engine] Speed test started
+12-23 16:00:13.473 I/SpotSight( 3449): [engine] Loaded the finder (standard) (tiny) with CPU, 4 threads in 1734 ms
+12-23 16:01:08.125 I/SpotSight( 3449): [engine] Speed test finished: tiny CPU:2 183 ms, tiny CPU:4 169 ms, tiny XNNPACK:4 395 ms, tiny NNAPI:4 506 ms, nano CPU:2 26 ms, nano CPU:4 22 ms, nano XNNPACK:4 36 ms, nano NNAPI:4 146 ms, plateFind CPU:1 80 ms, plateFind CPU:2 66 ms, plateFind CPU:3 139 ms, plateFind XNNPACK:4 69 ms, plateFind NNAPI:4 348 ms, plateFast CPU:1 20 ms, plateFast CPU:2 16 ms, plateFast CPU:3 13 ms, plateAcc CPU:1 171 ms, plateAcc CPU:2 185 ms, plateAcc CPU:3 98 ms, general CPU:1 157 ms, general CPU:2 109 ms, general CPU:3 85 ms, nature CPU:1 430 ms, nature CPU:2 392 ms, nature CPU:3 441 ms
+12-23 16:01:08.125 I/SpotSightTest( 3449): tiny CPU:2: 183 ms ok
+12-23 16:01:08.127 I/SpotSightTest( 3449): tiny CPU:4: 169 ms ok
+12-23 16:01:08.128 I/SpotSightTest( 3449): tiny XNNPACK:4: 395 ms ok
+12-23 16:01:08.128 I/SpotSightTest( 3449): tiny NNAPI:4: 506 ms ok
+12-23 16:01:08.128 I/SpotSightTest( 3449): nano CPU:2: 26 ms ok
+12-23 16:01:08.129 I/SpotSightTest( 3449): nano CPU:4: 22 ms ok
+12-23 16:01:08.129 I/SpotSightTest( 3449): nano XNNPACK:4: 36 ms ok
+12-23 16:01:08.130 I/SpotSightTest( 3449): nano NNAPI:4: 146 ms ok
+12-23 16:01:08.130 I/SpotSightTest( 3449): plateFind CPU:1: 80 ms ok
+12-23 16:01:08.130 I/SpotSightTest( 3449): plateFind CPU:2: 66 ms ok
+12-23 16:01:08.131 I/SpotSightTest( 3449): plateFind CPU:3: 139 ms ok
+12-23 16:01:08.131 I/SpotSightTest( 3449): plateFind XNNPACK:4: 69 ms ok
+12-23 16:01:08.132 I/SpotSightTest( 3449): plateFind NNAPI:4: 348 ms ok
+12-23 16:01:08.132 I/SpotSightTest( 3449): plateFast CPU:1: 20 ms ok
+12-23 16:01:08.132 I/SpotSightTest( 3449): plateFast CPU:2: 16 ms ok
+12-23 16:01:08.133 I/SpotSightTest( 3449): plateFast CPU:3: 13 ms ok
+12-23 16:01:08.134 I/SpotSightTest( 3449): plateAcc CPU:1: 171 ms ok
+12-23 16:01:08.134 I/SpotSightTest( 3449): plateAcc CPU:2: 185 ms ok
+12-23 16:01:08.134 I/SpotSightTest( 3449): plateAcc CPU:3: 98 ms ok
+12-23 16:01:08.135 I/SpotSightTest( 3449): general CPU:1: 157 ms ok
+12-23 16:01:08.135 I/SpotSightTest( 3449): general CPU:2: 109 ms ok
+12-23 16:01:08.136 I/SpotSightTest( 3449): general CPU:3: 85 ms ok
+12-23 16:01:08.136 I/SpotSightTest( 3449): nature CPU:1: 430 ms ok
+12-23 16:01:08.136 I/SpotSightTest( 3449): nature CPU:2: 392 ms ok
+12-23 16:01:08.137 I/SpotSightTest( 3449): nature CPU:3: 441 ms ok
+12-23 16:01:10.948 I/SpotSight( 3449): [engine] Loaded the exact kinds and dog breeds (general) with CPU, 2 threads in 166 ms
+12-23 16:01:11.196 I/SpotSight( 3449): [look] Looked at a cow: Cattle, in 526 ms
+12-23 16:01:12.753 I/SpotSightTest( 3449): screenshot 08-photo-cow
+12-23 16:01:15.268 I/SpotSight( 3449): [camera] The picture is 320x240 but frames are 1280x720: using 4:3 for both
+12-23 16:01:15.325 I/SpotSight( 3449): [camera] Camera set up for normal: 320x240 on the screen, frames 640x480 (asked for 1280x720)
+12-23 16:01:15.325 I/SpotSight( 3449): [camera] Lens: focuses from 0.05 m, hyperfocal 5.0 m, manual focus yes
+12-23 16:01:17.055 I/SpotSight( 3449): [engine] Loaded the plants, birds and wildlife (nature) with CPU, 2 threads in 324 ms
+12-23 16:01:17.579 I/SpotSight( 3449): [look] Looked at a bird: Chaffinch, in 1205 ms
+12-23 16:01:19.024 I/SpotSightTest( 3449): screenshot 11-photo-chaffinch
+12-23 16:01:20.558 I/SpotSight( 3449): [look] Looked at a spot: Purple foxglove, in 1194 ms
+12-23 16:01:21.986 I/SpotSightTest( 3449): screenshot 12-photo-foxglove
+12-23 16:01:23.210 I/SpotSight( 3449): [camera] The picture is 320x240 but frames are 1280x720: using 4:3 for both
+12-23 16:01:23.266 I/SpotSight( 3449): [camera] Camera set up for sharp: 320x240 on the screen, frames 1024x768 (asked for 1920x1080)
+12-23 16:01:23.266 I/SpotSight( 3449): [camera] Lens: focuses from 0.05 m, hyperfocal 5.0 m, manual focus yes
+12-23 16:01:24.454 I/SpotSight( 3449): [engine] Loaded the plate finder (plateFind) with CPU, 2 threads in 126 ms
+12-23 16:01:24.534 I/SpotSight( 3449): [engine] Loaded the plate reader (photos) (plateAcc) with CPU, 2 threads in 59 ms
+12-23 16:01:24.708 I/SpotSight( 3449): [look] Looked at a car: Car, in 651 ms
+12-23 16:01:26.060 I/SpotSightTest( 3449): screenshot 05-photo-car
+12-23 16:01:27.908 I/SpotSightTest( 3449): screenshot 06-kept
+12-23 16:01:29.318 I/SpotSightTest( 3449): screenshot 07-kept-one
+12-23 16:01:29.868 I/SpotSight( 3449): [camera] The picture is 320x240 but frames are 1280x720: using 4:3 for both
+12-23 16:01:29.909 I/SpotSight( 3449): [camera] Camera set up for normal: 320x240 on the screen, frames 640x480 (asked for 1280x720)
+12-23 16:01:29.909 I/SpotSight( 3449): [camera] Lens: focuses from 0.05 m, hyperfocal 5.0 m, manual focus yes
+12-23 16:01:32.627 I/SpotSightTest( 3449): screenshot 03-choose
+12-23 16:01:34.191 I/SpotSightTest( 3449): screenshot 04-choose-animals
+12-23 16:01:35.597 I/SpotSightTest( 3449): screenshot 04-choose-pets
+12-23 16:01:36.771 I/SpotSight( 3449): [look] Looked at a car: Car, in 194 ms
+12-23 16:01:41.664 I/SpotSight( 3449): [camera] The screen turned: 90°
+12-23 16:01:42.969 I/SpotSightTest( 3449): sideways: frame 640x480, screen turned 1
+12-23 16:01:42.986 I/SpotSightTest( 3449): screenshot 13-sideways
+12-23 16:01:43.275 I/SpotSight( 3449): [look] Looked at a cup: Espresso, in 135 ms
+12-23 16:01:44.568 I/SpotSightTest( 3449): screenshot 14-photo-sideways
+12-23 16:01:45.132 I/SpotSight( 3449): [camera] The screen turned: 0°
+12-23 16:01:46.540 I/SpotSightTest( 3449): camera: 320x240 on the screen, frames 640x480
+12-23 16:01:46.572 I/SpotSightTest( 3449): screenshot 01-spot
+12-23 16:01:46.664 I/SpotSight( 3449): [camera] The picture is 320x240 but frames are 1280x720: using 4:3 for both
+12-23 16:01:46.740 I/SpotSight( 3449): [camera] Camera set up for sharp: 320x240 on the screen, frames 1024x768 (asked for 1920x1080)
+12-23 16:01:46.741 I/SpotSight( 3449): [camera] Lens: focuses from 0.05 m, hyperfocal 5.0 m, manual focus yes
+12-23 16:01:48.769 I/SpotSightTest( 3449): screenshot 02-aim
+12-23 16:01:48.770 I/SpotSightTest( 3449): aim: Ensign 0.14, Flag 0.03, 103 ms
+12-23 16:01:49.285 I/SpotSight( 3449): [camera] The picture is 320x240 but frames are 1280x720: using 4:3 for both
+12-23 16:01:49.331 I/SpotSight( 3449): [camera] Camera set up for normal: 320x240 on the screen, frames 640x480 (asked for 1280x720)
+12-23 16:01:49.332 I/SpotSight( 3449): [camera] Lens: focuses from 0.05 m, hyperfocal 5.0 m, manual focus yes
+12-23 16:01:52.112 I/SpotSightTest( 3449): screenshot 09-settings
+12-23 16:01:53.509 I/SpotSightTest( 3449): screenshot 10-log
+12-23 16:01:53.821 I/AndroidRuntime( 3351): VM exiting with result code 0.

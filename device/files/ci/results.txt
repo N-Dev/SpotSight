@@ -1,0 +1,43 @@
+tiny CPU:2: 183 ms ok
+tiny CPU:4: 169 ms ok
+tiny XNNPACK:4: 395 ms ok
+tiny NNAPI:4: 506 ms ok
+nano CPU:2: 26 ms ok
+nano CPU:4: 22 ms ok
+nano XNNPACK:4: 36 ms ok
+nano NNAPI:4: 146 ms ok
+plateFind CPU:1: 80 ms ok
+plateFind CPU:2: 66 ms ok
+plateFind CPU:3: 139 ms ok
+plateFind XNNPACK:4: 69 ms ok
+plateFind NNAPI:4: 348 ms ok
+plateFast CPU:1: 20 ms ok
+plateFast CPU:2: 16 ms ok
+plateFast CPU:3: 13 ms ok
+plateAcc CPU:1: 171 ms ok
+plateAcc CPU:2: 185 ms ok
+plateAcc CPU:3: 98 ms ok
+general CPU:1: 157 ms ok
+general CPU:2: 109 ms ok
+general CPU:3: 85 ms ok
+nature CPU:1: 430 ms ok
+nature CPU:2: 392 ms ok
+nature CPU:3: 441 ms ok
+screenshot 08-photo-cow
+screenshot 11-photo-chaffinch
+screenshot 12-photo-foxglove
+screenshot 05-photo-car
+screenshot 06-kept
+screenshot 07-kept-one
+screenshot 03-choose
+screenshot 04-choose-animals
+screenshot 04-choose-pets
+sideways: frame 640x480, screen turned 1
+screenshot 13-sideways
+screenshot 14-photo-sideways
+camera: 320x240 on the screen, frames 640x480
+screenshot 01-spot
+screenshot 02-aim
+aim: Ensign 0.14, Flag 0.03, 103 ms
+screenshot 09-settings
+screenshot 10-log

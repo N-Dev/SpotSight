@@ -1,0 +1,17 @@
+
+Stiny two_cars: Car 0.84, Car 0.82, Car 0.81, Car 0.77, Car 0.76, Car 0.70 in 61 ms
+
+tiny cow: Cow 0.91
+
+]nano two_cars: Car 0.83, Car 0.82, Car 0.74, Car 0.64, Car 0.64, Car 0.59, Car 0.38 in 28 ms
+
+nano cow: Cow 0.94
+fmodels/general.onnx coffee.jpg: Espresso 0.47, Cup of tea 0.08, Demitasse 0.07, Coffee 0.05, Tea 0.04
+gmodels/general.onnx cat.jpg: Cat 0.55, Abyssinian 0.14, Feline 0.08, Egyptian cat 0.08, Tiger cat 0.06
+ymodels/general.onnx car_ie.jpg: Hatchback 0.32, Small car 0.30, People carrier 0.11, Estate car 0.02, Sport utility 0.02
+]models/general.onnx chaffinch.jpg: Chaffinch 0.73, Hawfinch 0.02, Brambling 0.02, Finch 0.02
+1models/nature.onnx chaffinch.jpg: Chaffinch 0.92
+€models/general.onnx foxglove.jpg: Foxglove 0.25, Common foxglove 0.17, Comfrey 0.04, Solomon's-seal 0.03, Silver-bell tree 0.02
+6models/nature.onnx foxglove.jpg: Purple foxglove 0.71
+models/general.onnx bracket_fungus.jpg: Fungus 0.72, Honey mushroom 0.19, Polypore 0.16, Bracket fungus 0.10, Club fungus 0.05
+¿models/nature.onnx bracket_fungus.jpg: Chicken of the woods 0.34, Western Hardwood Sulphur Shelf 0.24, Spectacular Rustgill 0.09, Mock Oyster Mushroom 0.05, Conifer Chicken of the Woods 0.02

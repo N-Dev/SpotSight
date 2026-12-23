@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.ndev.spotsight.core.ModelsTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-23T15:56:59.108Z" hostname="runnervmee2he" time="1.579">
+  <properties/>
+  <testcase name="eachCarsPlateIsReadFromTheCar" classname="io.github.ndev.spotsight.core.ModelsTest" time="1.162"/>
+  <testcase name="bothFindersFindCarsAndCattle" classname="io.github.ndev.spotsight.core.ModelsTest" time="0.416"/>
+  <system-out><![CDATA[tiny two_cars: Car 0.84, Car 0.82, Car 0.81, Car 0.77, Car 0.76, Car 0.70 in 61 ms
+tiny cow: Cow 0.91
+nano two_cars: Car 0.83, Car 0.82, Car 0.74, Car 0.64, Car 0.64, Car 0.59, Car 0.38 in 28 ms
+nano cow: Cow 0.94
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

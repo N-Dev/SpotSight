@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.ndev.spotsight.core.TrackingTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-23T15:57:01.557Z" hostname="runnervmee2he" time="0.027">
+  <properties/>
+  <testcase name="looksAreAveragedAndSettle" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.009"/>
+  <testcase name="softmaxAndSquares" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.0"/>
+  <testcase name="aThingGoesWhenItHasGone" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.002"/>
+  <testcase name="aVanThatIsBothACarAndATruckIsOneThing" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.0"/>
+  <testcase name="theNameDoesNotFlickerBetweenTwoThatAreClose" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.004"/>
+  <testcase name="weakBoxesKeepAThingGoingButNeverStartOne" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.001"/>
+  <testcase name="answersKeepToTheirGroup" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.001"/>
+  <testcase name="aRiderAndTheirHorseAreTwoThings" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.001"/>
+  <testcase name="aThingKeepsItsNumberAsItMoves" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.003"/>
+  <testcase name="aFlashIsNotShown" classname="io.github.ndev.spotsight.core.TrackingTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
